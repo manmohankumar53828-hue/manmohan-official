@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b35">
+  <meta name="description" content="Manmohan Kumar ki official website - profile, education aur question papers library.">
+  <title>MANMOHAN OFFICIAL | Manmohan Kumar</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101b35'/%3E%3Ctext x='32' y='43' font-size='32' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23e5bd68'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Manmohan Official home">MANMOHAN <span>OFFICIAL</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#library">Papers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Welcome to my official website</p>
+        <h1>Manmohan <span>Kumar</span></h1>
+        <p class="hero-text">Diploma student, learner aur education updates ke liye official home. Question Paper Library se papers aur answer keys download karein.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#library">Question Papers</a>
+          <a class="button button-secondary" id="whatsapp-link" href="https://wa.me/918405892530" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <div class="profile-mark" aria-label="Manmohan Kumar">
+        <span>MK</span>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">A little about me</p>
+        <h2>About Me</h2>
+      </div>
+      <p class="lead">My name is Manmohan Kumar. This is my official personal website, created to share my profile, education and updates.</p>
+    </section>
+
+    <section id="education" class="section section-tint">
+      <div class="section-heading">
+        <p class="eyebrow">My learning journey</p>
+        <h2>Education</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card"><span class="card-number">01</span><h3>Diploma</h3><p>Chemical Engineering</p></article>
+        <article class="card"><span class="card-number">02</span><h3>University</h3><p>Guru Kashi University, Bathinda</p></article>
+        <article class="card"><span class="card-number">03</span><h3>Current Study</h3><p>Diploma - 1st Year</p></article>
+      </div>
+    </section>
+
+    <section id="library" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Free download</p>
+        <h2>Question Paper Library</h2>
+      </div>
+
+      <div class="library-toolbar">
+        <label class="search-box">
+          <span class="sr-only">Search papers</span>
+          <input id="paper-search" type="search" placeholder="Subject, year ya paper naam search karein">
+        </label>
+        <label>
+          <span class="sr-only">Filter by subject</span>
+          <select id="subject-filter"><option value="">Sab subjects</option></select>
+        </label>
+        <label>
+          <span class="sr-only">Filter by type</span>
+          <select id="type-filter">
+            <option value="">Sab types</option>
+            <option value="Question Paper">Question Paper</option>
+            <option value="Answer Key">Answer Key</option>
+            <option value="Notes">Notes</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="paper-count" class="paper-count" aria-live="polite"></div>
+      <div id="paper-list" class="paper-list"></div>
+
+      <div class="upload-strip">
+        <div>
+          <strong>PDF submit karna hai?</strong>
+          <p>GitHub issue mein details aur PDF attachment bhejein.</p>
+        </div>
+        <a class="button button-primary" id="submit-paper" href="https://github.com/manmohankumar53828-hue/manmohan-official/issues/new?template=paper-submission.yml" target="_blank" rel="noopener">Submit Paper</a>
+      </div>
+    </section>
+
+    <section id="faq" class="section section-tint">
+      <div class="section-heading">
+        <p class="eyebrow">Aksar puche jaane wale sawal</p>
+        <h2>Questions &amp; Answers</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Kya study kar rahe hain?</summary><p>Main Chemical Engineering mein Diploma kar raha hoon, 1st Year.</p></details>
+        <details><summary>Kis university mein padhte hain?</summary><p>Guru Kashi University, Bathinda.</p></details>
+        <details><summary>Paper kaise download karein?</summary><p>Library mein subject, year ya naam search karein, phir Download par click karein.</p></details>
+        <details><summary>Kaise sampark karein?</summary><p>WhatsApp button se seedha message bhejein.</p></details>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <p class="eyebrow">Get in touch</p>
+      <h2>Need help or want to share a paper?</h2>
+      <p>Messages aur enquiries ke liye WhatsApp par contact karein.</p>
+      <a class="button button-primary" href="https://wa.me/918405892530" target="_blank" rel="noopener">Message on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Manmohan Kumar</p>
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/918405892530" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+  <script src="script.js"></script>
+</body>
+</html>

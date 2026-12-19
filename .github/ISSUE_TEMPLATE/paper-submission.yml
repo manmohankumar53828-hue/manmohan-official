@@ -1,0 +1,43 @@
+name: Submit question paper or answer key
+description: PDF submit karne ke liye is form ko bharein
+title: "[PDF] "
+labels:
+  - paper-submission
+body:
+  - type: input
+    id: title
+    attributes:
+      label: File title
+      placeholder: "Example: Chemical Engineering - 2025"
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: File type
+      options:
+        - Question Paper
+        - Answer Key
+        - Notes
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: Subject
+      placeholder: "Example: Thermodynamics"
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "Example: 2025"
+  - type: textarea
+    id: attachment
+    attributes:
+      label: PDF attachment
+      description: Submit karne ke baad attachment area mein PDF drag/drop karein.
+    validations:
+      required: true
